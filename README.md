@@ -22,7 +22,7 @@ of where the call to `p` happens.
 
 ; after
 ; will print something like "REPL:4:15: 3" if x is 3
-(load "https://github.com/carpentry-org/p@master")
+(load "https://github.com/carpentry-org/p@main")
 (if (= (p x) 2)
   ; complicated thing
   ; other complicated thing
